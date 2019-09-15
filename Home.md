@@ -20,12 +20,14 @@ User : {
 Dog : {
   name: string,
   age: number,
+  sex: number, // 1 = mail, 2 = femail
   album: string [], // an array of image links
   breed: string,
   profileDesc: string,
   availableTimes: Date [], // JS date instances
   profilePic: string, // image link
   profileVid: string, //video link
+  profileVidThumbnail: string, // link for thumbnail image
   walks: Walk[]
 }
 Shelter : {
